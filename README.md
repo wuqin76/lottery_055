@@ -1,4 +1,4 @@
-# Hardhat DeFi 项目_55
+# Hardhat DeFi 项目\_55
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Hardhat](https://img.shields.io/badge/Built%20with-Hardhat-FFDB1C.svg)](https://hardhat.org/)
@@ -7,27 +7,27 @@
 
 这是一个基于 Hardhat 的 DeFi（去中心化金融）项目，演示如何与 Aave 协议进行交互。本项目展示了如何：
 
-- 将 ETH 转换为 WETH（Wrapped ETH）
-- 在 Aave 协议中存入资产作为抵押品
-- 借出其他资产（如 DAI）
-- 偿还借款
-- 查询账户数据和借贷能力
+-   将 ETH 转换为 WETH（Wrapped ETH）
+-   在 Aave 协议中存入资产作为抵押品
+-   借出其他资产（如 DAI）
+-   偿还借款
+-   查询账户数据和借贷能力
 
 ## 🎯 项目特点
 
-- ✅ 完整的 Aave V2 协议交互示例
-- ✅ 使用 Chainlink 价格预言机获取实时价格
-- ✅ 支持主网分叉测试
-- ✅ 包含完整的借贷流程演示
-- ✅ 模块化的代码结构，易于理解和扩展
+-   ✅ 完整的 Aave V2 协议交互示例
+-   ✅ 使用 Chainlink 价格预言机获取实时价格
+-   ✅ 支持主网分叉测试
+-   ✅ 包含完整的借贷流程演示
+-   ✅ 模块化的代码结构，易于理解和扩展
 
 ## 🛠 技术栈
 
-- **Hardhat**: 以太坊开发环境
-- **Ethers.js**: 以太坊库，用于与区块链交互
-- **Aave Protocol V2**: 去中心化借贷协议
-- **Chainlink**: 去中心化预言机网络
-- **Solidity**: 智能合约开发语言
+-   **Hardhat**: 以太坊开发环境
+-   **Ethers.js**: 以太坊库，用于与区块链交互
+-   **Aave Protocol V2**: 去中心化借贷协议
+-   **Chainlink**: 去中心化预言机网络
+-   **Solidity**: 智能合约开发语言
 
 ## 📦 安装依赖
 
@@ -98,9 +98,10 @@ hardhat-defi_55/
 ### 什么是 Aave？
 
 Aave 是一个开源的去中心化借贷协议，允许用户：
-- **存入资产**并赚取利息
-- **借出资产**用于其他用途
-- **闪电贷**：无需抵押的即时贷款
+
+-   **存入资产**并赚取利息
+-   **借出资产**用于其他用途
+-   **闪电贷**：无需抵押的即时贷款
 
 ### 什么是 WETH？
 
@@ -163,18 +164,18 @@ npx hardhat coverage
 
 ## 📋 待办事项
 
-- [ ] 添加更多 Aave 协议功能示例
-- [ ] 支持 Aave V3 协议
-- [ ] 添加单元测试
-- [ ] 添加闪电贷示例
-- [ ] 支持更多 DeFi 协议集成
+-   [ ] 添加更多 Aave 协议功能示例
+-   [ ] 支持 Aave V3 协议
+-   [ ] 添加单元测试
+-   [ ] 添加闪电贷示例
+-   [ ] 支持更多 DeFi 协议集成
 
 ## ⚠️ 注意事项
 
-- 本项目仅用于学习和演示目的
-- 不要在主网上使用测试私钥
-- 请确保理解代码逻辑后再在主网上操作
-- DeFi 操作存在风险，请谨慎使用
+-   本项目仅用于学习和演示目的
+-   不要在主网上使用测试私钥
+-   请确保理解代码逻辑后再在主网上操作
+-   DeFi 操作存在风险，请谨慎使用
 
 ## 📄 许可证
 
@@ -182,21 +183,21 @@ npx hardhat coverage
 
 ## 🔗 相关链接
 
-- [Aave 官方文档](https://docs.aave.com/)
-- [Hardhat 文档](https://hardhat.org/docs)
-- [Ethers.js 文档](https://docs.ethers.io/)
-- [Chainlink 文档](https://docs.chain.link/)
+-   [Aave 官方文档](https://docs.aave.com/)
+-   [Hardhat 文档](https://hardhat.org/docs)
+-   [Ethers.js 文档](https://docs.ethers.io/)
+-   [Chainlink 文档](https://docs.chain.link/)
 
 ## 👨‍💻 作者
 
-- 学号: xxx055
-- GitHub: [@drh123](https://github.com/drh123)
+-   学号: xxx055
+-   GitHub: [@drh123](https://github.com/drh123)
 
 ## 🙏 致谢
 
-- Patrick Collins 的 [Hardhat FreeCodeCamp 教程](https://github.com/PatrickAlphaC/hardhat-defi-fcc)
-- Aave 团队提供的优秀协议
-- Hardhat 开发团队
+-   Patrick Collins 的 [Hardhat FreeCodeCamp 教程](https://github.com/PatrickAlphaC/hardhat-defi-fcc)
+-   Aave 团队提供的优秀协议
+-   Hardhat 开发团队
 
 ---
 
