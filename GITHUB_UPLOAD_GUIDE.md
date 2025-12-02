@@ -9,10 +9,10 @@
 1. 登录 [GitHub](https://github.com)
 2. 点击右上角的 `+` 号，选择 `New repository`
 3. 填写仓库信息:
-   - **Repository name**: `hardhat-defi_55`
-   - **Description**: `Hardhat DeFi 项目 - 学号055 - 完整的 Aave 协议交互教程`
-   - **Visibility**: `Public` (公开) 或 `Private` (私有)
-   - **不要**勾选 "Initialize this repository with a README"
+    - **Repository name**: `hardhat-defi_55`
+    - **Description**: `Hardhat DeFi 项目 - 学号055 - 完整的 Aave 协议交互教程`
+    - **Visibility**: `Public` (公开) 或 `Private` (私有)
+    - **不要**勾选 "Initialize this repository with a README"
 4. 点击 `Create repository`
 
 ### 2. 配置 Git 用户信息 (如果还没配置)
@@ -128,7 +128,7 @@ chmod +x push_to_github.sh
 
 ## 🔧 常见问题
 
-### 问题1: 推送被拒绝
+### 问题 1: 推送被拒绝
 
 ```
 error: failed to push some refs to 'https://github.com/xxx/hardhat-defi_55.git'
@@ -144,7 +144,7 @@ git pull origin main --rebase
 git push origin main
 ```
 
-### 问题2: 需要输入用户名密码
+### 问题 2: 需要输入用户名密码
 
 如果使用 HTTPS 方式，GitHub 现在要求使用 Personal Access Token (PAT) 而不是密码。
 
@@ -156,7 +156,7 @@ git push origin main
 4. 复制生成的 token
 5. 推送时使用 token 作为密码
 
-### 问题3: 更改远程仓库地址
+### 问题 3: 更改远程仓库地址
 
 ```bash
 # 查看当前 remote
@@ -179,13 +179,13 @@ git remote add origin https://github.com/新用户名/hardhat-defi_55.git
 1. 点击右侧的 ⚙️ (设置)
 2. 添加描述: `Hardhat DeFi 教程项目 - Aave 协议交互示例`
 3. 添加主题标签:
-   - `hardhat`
-   - `defi`
-   - `aave`
-   - `ethereum`
-   - `solidity`
-   - `blockchain`
-   - `tutorial`
+    - `hardhat`
+    - `defi`
+    - `aave`
+    - `ethereum`
+    - `solidity`
+    - `blockchain`
+    - `tutorial`
 
 ### 2. 创建第一个 Issue
 
@@ -194,6 +194,7 @@ git remote add origin https://github.com/新用户名/hardhat-defi_55.git
 **标题**: `[QUESTION] 欢迎大家提问和讨论`
 
 **内容**:
+
 ```markdown
 ## 👋 欢迎来到 Hardhat DeFi_55 项目!
 
@@ -201,27 +202,27 @@ git remote add origin https://github.com/新用户名/hardhat-defi_55.git
 
 ### 📚 项目内容
 
-- ✅ 完整的 Aave V2 协议交互代码
-- ✅ 详细的中文文档
-- ✅ 分支管理演示
-- ✅ 五看三定战略分析
+-   ✅ 完整的 Aave V2 协议交互代码
+-   ✅ 详细的中文文档
+-   ✅ 分支管理演示
+-   ✅ 五看三定战略分析
 
 ### 🤝 欢迎参与
 
 如果你对这个项目感兴趣:
 
-- ⭐ 给个 Star 表示支持
-- 👀 Watch 关注项目更新
-- 🐛 发现问题请提 Issue
-- 💡 有想法请提建议
-- 🔀 欢迎提 Pull Request
+-   ⭐ 给个 Star 表示支持
+-   👀 Watch 关注项目更新
+-   🐛 发现问题请提 Issue
+-   💡 有想法请提建议
+-   🔀 欢迎提 Pull Request
 
 ### 📝 讨论话题
 
-- DeFi 协议学习经验
-- Hardhat 开发技巧
-- 智能合约最佳实践
-- 项目改进建议
+-   DeFi 协议学习经验
+-   Hardhat 开发技巧
+-   智能合约最佳实践
+-   项目改进建议
 
 期待与大家交流! 🎉
 ```
@@ -257,33 +258,36 @@ git remote add origin https://github.com/新用户名/hardhat-defi_55.git
 
 访问你的 GitHub 仓库,应该看到:
 
-- ✅ 所有文件已上传
-- ✅ 多个分支 (main, dev, feature/*)
-- ✅ 提交历史完整
-- ✅ README 正确显示
-- ✅ LICENSE 文件存在
-- ✅ Issue/PR 模板可用
+-   ✅ 所有文件已上传
+-   ✅ 多个分支 (main, dev, feature/\*)
+-   ✅ 提交历史完整
+-   ✅ README 正确显示
+-   ✅ LICENSE 文件存在
+-   ✅ Issue/PR 模板可用
 
 ## 🎯 下一步
 
 1. **完善文档**
-   - 根据实际测试更新文档
-   - 添加截图和示例
+
+    - 根据实际测试更新文档
+    - 添加截图和示例
 
 2. **创建 Release**
-   - 打标签: `git tag -a v1.0.0 -m "第一个版本"`
-   - 推送标签: `git push --tags`
-   - 在 GitHub 创建 Release
+
+    - 打标签: `git tag -a v1.0.0 -m "第一个版本"`
+    - 推送标签: `git push --tags`
+    - 在 GitHub 创建 Release
 
 3. **推广项目**
-   - 在技术社区分享
-   - 写博客介绍
-   - 与同学交流
+
+    - 在技术社区分享
+    - 写博客介绍
+    - 与同学交流
 
 4. **持续更新**
-   - 修复 Bug
-   - 添加新功能
-   - 更新文档
+    - 修复 Bug
+    - 添加新功能
+    - 更新文档
 
 ---
 
